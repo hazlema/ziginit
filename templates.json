@@ -1,0 +1,45 @@
+{
+  "basic": {
+    "description": "Basic Zig project with no dependencies",
+    "deps": [],
+    "copy": []
+  },
+  "raylib": {
+    "description": "Zig project with Raylib game development library",
+    "deps": [
+      {
+        "name": "raylib_zig",
+        "url": "git+https://github.com/raylib-zig/raylib-zig?ref=devel"
+      }
+    ],
+    "copy": [
+      {
+        "src": "templates/raylib/main.zig",
+        "dest": "src/main.zig"
+      },
+      {
+        "src": "templates/raylib/build.zig",
+        "dest": "build.zig"
+      }
+    ]
+  },
+  "cli": {
+    "description": "Command-line application with argument parsing",
+    "deps": [
+      {
+        "name": "cli",
+        "url": "git+https://github.com/sam701/zig-cli?ref=zig-0.15"
+      }
+    ],
+    "copy": [
+      {
+        "src": "templates/cli/main.zig",
+        "dest": "src/main.zig"
+      },
+      {
+        "src": "templates/cli/build.zig",
+        "dest": "build.zig"
+      }
+    ]
+  }
+}

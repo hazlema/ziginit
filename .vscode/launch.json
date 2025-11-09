@@ -1,0 +1,15 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "lldb",
+			"request": "launch",
+			"name": "ziginit",
+			"program": "${workspaceFolder}/zig-out/bin/ziginit",
+			"args": [],
+			"cwd": "${workspaceFolder}",
+			"preLaunchTask": "zig build",
+			"sourceLanguages": ["zig"]
+		}
+	]
+}

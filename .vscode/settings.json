@@ -1,0 +1,7 @@
+{
+    "zig.path": "/opt/zig/zig",
+    "zig.zls.path": "/home/frosty/.local/bin/zls",
+    "zig.zls.enabled": "on",
+ 	"zig.formattingProvider": "off",
+	"editor.formatOnSave": false
+}
